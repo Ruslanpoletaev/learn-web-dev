@@ -1,26 +1,152 @@
+
 <!DOCTYPE html>
 <html lang="ru">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Выбор даты и времени</title>
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <!--
-      ЗАДАНИЕ
-      ========
-      Сверстать страницу выбора даты и времени по своему макету.
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ROYAL BARBERS — Выбор даты и времени</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
 
-      Пока это только вёрстка. Никакого JavaScript — ни кликов,
-      ни переходов, ни выбора дня. Всё статично.
+    <header class="header">
+        <a href="#" class="logo">ROYAL BARBERS</a>
 
-      Стили пишите в styles.css. Разметку — здесь.
-    -->
+        <nav class="navigation">
+            <a href="#">УСЛУГИ</a>
+            <a href="#">МАСТЕРА</a>
+            <a href="#">ОТЗЫВЫ</a>
+            <a href="#">КОНТАКТЫ</a>
+            <a href="#">ЗАПИСАТЬСЯ</a>
+        </nav>
+    </header>
 
-    <div class="page">
-      <!-- Начните отсюда. Разметьте шапку, основную область
-           с календарём и слотами, подвал. -->
-    </div>
-  </body>
+    <section class="progress">
+        <div class="progress-step completed">1</div>
+        <div class="progress-line"></div>
+        <div class="progress-step completed">2</div>
+        <div class="progress-line"></div>
+        <div class="progress-step active">3</div>
+        <div class="progress-line"></div>
+        <div class="progress-step">4</div>
+        <div class="progress-line"></div>
+        <div class="progress-step">5</div>
+        <div class="progress-line"></div>
+    </section>
+
+    <main class="main">
+
+        <div class="heading">
+            <span class="heading-decoration"></span>
+            <h1>ВЫБОР ДАТЫ И ВРЕМЕНИ</h1>
+        </div>
+
+        <p class="subtitle">
+            ВЫБЕРИТЕ УДОБНУЮ ДАТУ И ВРЕМЯ ДЛЯ ПОСЕЩЕНИЯ БАРБЕРШОПА
+        </p>
+
+        <div class="booking-content">
+
+            <section class="calendar-card">
+
+                <div class="calendar-header">
+                    <h2>Июнь 2025</h2>
+
+                    <div class="month-buttons">
+                        <button aria-label="Предыдущий месяц">‹</button>
+                        <button aria-label="Следующий месяц">›</button>
+                    </div>
+                </div>
+
+                <div class="calendar-grid">
+
+                    <div class="weekday">Пн</div>
+                    <div class="weekday">Вт</div>
+                    <div class="weekday">Ср</div>
+                    <div class="weekday">Чт</div>
+                    <div class="weekday">Пт</div>
+                    <div class="weekday">Сб</div>
+                    <div class="weekday">Вс</div>
+
+                    <div class="day muted">26</div>
+                    <div class="day muted">27</div>
+                    <div class="day muted">28</div>
+                    <div class="day muted">29</div>
+                    <div class="day muted">30</div>
+                    <div class="day muted">31</div>
+                    <div class="day">1</div>
+
+                    <div class="day selected-light">2</div>
+                    <div class="day selected-light">3</div>
+                    <div class="day selected-light">4</div>
+                    <div class="day selected-light">5</div>
+                    <div class="day selected-light">6</div>
+                    <div class="day">7</div>
+                    <div class="day">8</div>
+
+                    <div class="day selected-light">9</div>
+                    <div class="day selected-light">10</div>
+                    <div class="day selected-light">11</div>
+                    <div class="day selected">12</div>
+                    <div class="day selected-light">13</div>
+                    <div class="day selected-light">14</div>
+                    <div class="day selected-light">15</div>
+
+                    <div class="day selected-light">16</div>
+                    <div class="day selected-light">17</div>
+                    <div class="day selected-light">18</div>
+                    <div class="day selected-light">19</div>
+                    <div class="day selected-light">20</div>
+                    <div class="day selected-light">21</div>
+                    <div class="day selected-light">22</div>
+
+                </div>
+            </section>
+
+            <section class="time-card">
+
+                <h2>Доступное время</h2>
+
+                <div class="time-grid">
+
+                    <button class="time-slot">10:00</button>
+
+                    <button class="time-slot busy">
+                        11:00
+                        <span>Занято</span>
+                    </button>
+
+                    <button class="time-slot">12:00</button>
+
+                    <button class="time-slot busy">
+                        13:00
+                        <span>Занято</span>
+                    </button>
+
+                    <button class="time-slot chosen">14:00</button>
+                    <button class="time-slot">15:00</button>
+                    <button class="time-slot">16:00</button>
+                    <button class="time-slot">17:00</button>
+
+                </div>
+            </section>
+
+        </div>
+
+    </main>
+
+    <footer class="footer">
+
+        <div class="selected-info">
+            <span>ВЫБРАННОЕ ВРЕМЯ</span>
+            <strong>12 ИЮНЯ · 14:00</strong>
+        </div>
+
+        <button class="error-button">ОШИБКА</button>
+
+        <button class="continue-button">ПРОДОЛЖИТЬ</button>
+
+    </footer>
+
+</body>
 </html>
